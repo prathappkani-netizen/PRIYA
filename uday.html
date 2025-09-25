@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> MY LOVE </title>
+<link rel="icon" type="image/png" sizes="100%" href="https://pngtree.com/so/valentines-day">
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #ffe6e6; /* Light pink background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .container {
+    text-align: center;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: #fff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3); /* Added shadow */
+  }
+
+  h1 {
+    font-size: 36px;
+    color: #ff3399; /* Rose pink */
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Added text shadow */
+  }
+
+  h3 {
+    font-size: 20px;
+    color: #ffbdc7; /* Rose pink */
+    margin-bottom: 0px;
+  }
+
+  p {
+    font-size: 20px; /* Increased font size */
+    color: #660033; /* Dark pink text */
+    margin-bottom: 30px;
+    font-family: 'Segoe Script', cursive; /* Romantic font */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Added text shadow */
+  }
+
+  .gif-container {
+    width: 80%;
+    max-width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3); /* Added shadow */
+    margin: 0 auto; /* Center the gif */
+    margin-bottom: 30px;
+  }
+
+  img {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  button {
+    padding: 12px 24px;
+    font-size: 18px;
+    border: 2px solid #ff99cc; /* Light pink border */
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 10px;
+    transition: all 0.3s ease;
+    outline: none;
+    background-color: #ff3399; /* Rose pink */
+    color: #fff;
+  }
+
+  button:hover {
+    background-color: #e6005c; /* Lighter shade of pink */
+    border-color: #e6005c; /* Lighter shade of pink border on hover */
+    transform: scale(1.1);
+  }
+
+  button:focus {
+    box-shadow: 0 0 0 3px #ff66b3; /* Pink outline when focused */
+  }
+
+  .shake {
+    animation: shake 0.5s ease-in-out;
+  }
+
+  @keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>HEY PRIYA!</h1>
+  <h3>(the prettiest woman i have ever met)</h3>
+  <p> Hey… I know it’s only been a month, but in this one month it feels like I’ve found someone who understands me in a way no one else ever has. With you, I don’t have to pretend — you just get me. We talk like we’ve known each other forever, and honestly, I don’t want this to be just “talking.”</p>
+<p>i know we havent had a PROPER PROPOSAL. So, here’s me asking you PROPERLY… will you be UDAY'S girlfriend? Not just for now, but for real,</p><p> FOR ALWAYS(FOREVER)!</p>
+  <div class="gif-container">
+    <img src="https://tse1.explicit.bing.net/th/id/OIP.8s2U9kb3pVh2DUEJbH66YwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3">
+  </div>
+  <button id="yesButton" onclick="playSong()">Yes, I'd love to!</button>
+  <button id="noButton" onclick="noClicked()">NO!</button>
+</div>
+
+<script>
+  function playSong() {
+    var mp3Url = 'https://github.com/prathappkani-netizen/PRIYA/blob/main/WhatsApp%20Audio%202025-09-25%20at%2023.28.34_657967ac.waptt.opus';
+    var audio = new Audio(mp3Url);
+    audio.play();
+    alert("I love you so muchhhhhhhhh! ❤");
+  }
+
+  function noClicked() {
+    alert("Think again.");
+    document.getElementById('noButton').classList.add('shake');
+    setTimeout(function() {
+      document.getElementById('noButton').classList.remove('shake');
+    }, 500);
+  }
+</script>
+</body>
+</html>
